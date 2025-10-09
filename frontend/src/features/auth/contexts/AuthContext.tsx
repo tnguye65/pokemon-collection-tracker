@@ -30,7 +30,14 @@ export function AuthProvider({ children }: AuthProviderProps) {
 
   const login = async (userData: User) => {
     setUser(userData);
-    navigate('/search');
+    navigate('/collection');
+  }
+
+  const register = async (userData: User) => {
+    // For registration, don't set user state immediately
+    // Let them login manually for better UX
+    console.log('Registration successful for:', userData.username);
+    navigate('/login');
   }
 
   const logout = async () : Promise<void> => {
@@ -61,6 +68,7 @@ export function AuthProvider({ children }: AuthProviderProps) {
     user,
     isLoading,
     login,
+    register,
     logout,
   };
 

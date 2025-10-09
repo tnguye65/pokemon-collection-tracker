@@ -6,20 +6,28 @@ import java.util.Map;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;
+import com.github.tnguye65.pokemoncollection.pokemon_collection_tracker.dto.pokemon.subs.TCGdexAbility;
+import com.github.tnguye65.pokemoncollection.pokemon_collection_tracker.dto.pokemon.subs.TCGdexAttack;
+import com.github.tnguye65.pokemoncollection.pokemon_collection_tracker.dto.pokemon.subs.TCGdexBooster;
+import com.github.tnguye65.pokemoncollection.pokemon_collection_tracker.dto.pokemon.subs.TCGdexItem;
+import com.github.tnguye65.pokemoncollection.pokemon_collection_tracker.dto.pokemon.subs.TCGdexLegal;
+import com.github.tnguye65.pokemoncollection.pokemon_collection_tracker.dto.pokemon.subs.TCGdexPricing;
+import com.github.tnguye65.pokemoncollection.pokemon_collection_tracker.dto.pokemon.subs.TCGdexVariants;
+import com.github.tnguye65.pokemoncollection.pokemon_collection_tracker.dto.pokemon.subs.TCGdexWeakness;
 
 @JsonIgnoreProperties(ignoreUnknown = true)
 public class TCGdexCard extends TCGdexCardBrief {
-    public String category;
-    public String illustrator;
-    public String rarity;
-    public TCGdexSetBrief set;
-    public TCGdexVariants variants;
+    private String category;
+    private String illustrator;
+    private String rarity;
+    private TCGdexSetBrief set;
+    private TCGdexVariants variants;
 
-    public TCGdexBooster boosters;
-    public String updated;
+    private TCGdexBooster boosters;
+    private String updated;
 
     @JsonProperty(value = "pricing", required = false)
-    public TCGdexPricing pricing;
+    private TCGdexPricing pricing;
 
     @JsonProperty("variants_detailed")
     private List<Map<String, String>> variantsDetailed;

@@ -8,6 +8,7 @@ interface User {
 interface AuthContextType {
   user: User | null
   login: (userData: User) => void
+  register: (userData: User) => Promise<void>
   logout: () => void
   isLoading: boolean
 }

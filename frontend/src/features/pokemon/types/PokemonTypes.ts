@@ -21,5 +21,17 @@ export interface PokemonCard extends PokemonCardBrief {
   // Only add fields as you need them in your UI
 }
 
+export interface PaginatedCardResponse {
+  cards: PokemonCardBrief[];
+  currentPage: number;
+  itemsPerPage: number;
+  totalItems: number;
+  totalPages: number;
+  hasNext: boolean;
+  hasPrevious: boolean;
+  isFirst: boolean;
+  isLast: boolean;
+}
+
 // Re-export UserCollection from CollectionTypes to avoid duplication
 export type { UserCollection, PokemonCardDetails } from '../../collection/types/CollectionTypes';

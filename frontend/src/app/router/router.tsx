@@ -5,7 +5,9 @@ import LoginForm from '../../components/forms/LoginForm';
 import RegisterForm from '../../components/forms/RegisterForm';
 import UserProfile from '../../components/forms/UserProfile';
 import PokemonSearch from '../../features/pokemon/components/PokemonSearch';
+import LandingPage from '../../features/landing/LandingPage';
 import { ProtectedRoute } from './ProtectedRoute';
+import PokemonInfo from '../../features/pokemon/components/PokemonInfo';
 
 export const router = createBrowserRouter([
     {
@@ -14,7 +16,11 @@ export const router = createBrowserRouter([
         children: [
             {
                 index: true,
-                element: <Navigate to="/search" replace />,
+                element: <Navigate to="/landing" replace />,
+            },
+            {
+                path: 'landing',
+                element: <LandingPage />
             },
             {
                 path: 'login',
@@ -22,7 +28,7 @@ export const router = createBrowserRouter([
             },
             {
                 path: 'register',
-                element: <RegisterForm onSuccessfulRegister={() => window.location.href = '/login'} />,
+                element: <RegisterForm />,
             },
             {
                 path: 'collection',
@@ -35,9 +41,7 @@ export const router = createBrowserRouter([
             {
                 path: 'search',
                 element: (
-                    <ProtectedRoute>
-                        <PokemonSearch />
-                    </ProtectedRoute>
+                    <PokemonSearch />
                 ),
             },
             {
@@ -48,6 +52,12 @@ export const router = createBrowserRouter([
                     </ProtectedRoute>
                 ),
             },
+            {
+                path: 'card/:cardId',
+                element: (
+                    <PokemonInfo />
+                )
+            }
         ],
     },
 ]);

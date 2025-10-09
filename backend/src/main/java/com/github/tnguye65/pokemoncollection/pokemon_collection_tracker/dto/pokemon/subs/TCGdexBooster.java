@@ -1,4 +1,4 @@
-package com.github.tnguye65.pokemoncollection.pokemon_collection_tracker.dto.pokemon;
+package com.github.tnguye65.pokemoncollection.pokemon_collection_tracker.dto.pokemon.subs;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;

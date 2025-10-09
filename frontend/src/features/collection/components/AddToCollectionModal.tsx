@@ -57,7 +57,7 @@ const AddToCollectionModal: React.FC<AddToCollectionModalProps> = ({
           {/* Card Preview */}
           <div className="flex items-center mb-4 p-3 bg-gray-50 rounded-lg">
             <img
-              src={card.image + '/low.webp'}
+              src={card.image ? card.image + '/low.webp' : '/src/assets/placeholder.png'}
               alt={card.name}
               className="w-12 h-16 object-contain rounded mr-3"
             />

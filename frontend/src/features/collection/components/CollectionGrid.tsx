@@ -99,7 +99,7 @@ export const CollectionGrid: React.FC<CollectionGridProps> = ({
                 <td className="px-6 py-4 whitespace-nowrap">
                   <div className="flex items-center">
                     <img
-                      src={item.cardDetails?.image + '/low.webp' || '/placeholder-card.png'}
+                      src={item.cardDetails?.image ? item.cardDetails.image + '/low.webp' : '/src/assets/placeholder.png'}
                       alt={item.cardDetails?.name}
                       className="h-16 w-12 object-cover rounded"
                       onError={(e) => {
@@ -166,7 +166,7 @@ export const CollectionGrid: React.FC<CollectionGridProps> = ({
         <div key={item.id} className="bg-white rounded-lg shadow-sm border hover:shadow-md transition-shadow">
           <div className="aspect-[3/4] relative overflow-hidden rounded-t-lg">
             <img
-              src={item.cardDetails?.image + '/low.webp' || '/placeholder-card.png'}
+              src={item.cardDetails?.image ? item.cardDetails.image + '/low.webp' : '/src/assets/placeholder.png'}
               alt={item.cardDetails?.name}
               className="w-full h-full object-cover"
               onError={(e) => {

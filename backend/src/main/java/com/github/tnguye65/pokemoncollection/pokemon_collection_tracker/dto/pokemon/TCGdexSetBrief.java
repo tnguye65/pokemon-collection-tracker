@@ -58,6 +58,12 @@ public class TCGdexSetBrief {
         private Integer total;
         private Integer official;
 
+        // For full sets
+        private Integer firstEd;
+        private Integer holo;
+        private Integer normal;
+        private Integer reverse;
+
         public TCGdexCardCount() {
         }
 
@@ -75,6 +81,38 @@ public class TCGdexSetBrief {
 
         public void setOfficial(Integer official) {
             this.official = official;
+        }
+
+        public Integer getFirstEd() {
+            return firstEd;
+        }
+
+        public void setFirstEd(Integer firstEd) {
+            this.firstEd = firstEd;
+        }
+
+        public Integer getHolo() {
+            return holo;
+        }
+
+        public void setHolo(Integer holo) {
+            this.holo = holo;
+        }
+
+        public Integer getNormal() {
+            return normal;
+        }
+
+        public void setNormal(Integer normal) {
+            this.normal = normal;
+        }
+
+        public Integer getReverse() {
+            return reverse;
+        }
+
+        public void setReverse(Integer reverse) {
+            this.reverse = reverse;
         }
     }
     

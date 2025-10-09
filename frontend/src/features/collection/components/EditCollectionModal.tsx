@@ -73,7 +73,7 @@ export const EditCollectionModal: React.FC<EditCollectionModalProps> = ({
                     {/* Card Info */}
                     <div className="flex items-center mb-4 p-3 bg-gray-50 rounded-lg">
                         <img
-                            src={item.cardDetails?.image || '/placeholder-card.png'}
+                            src={item.cardDetails?.image || '/src/assets/placeholder.png'}
                             alt={item.cardDetails?.name}
                             className="w-12 h-16 object-cover rounded"
                         />
